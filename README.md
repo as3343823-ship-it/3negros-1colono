@@ -2,6 +2,8 @@
 
 Página de divulgação do grupo de WhatsApp **3Negros &amp; 1Colono** — Edmilson, Vanilson, Adolfo e Alessandro.
 
+**No ar:** https://3negros-1colono.vercel.app
+
 Identidade visual brutalista em preto e branco: letreiro rolando no topo, título gigante com bloco invertido, botões de sombra dura, faixa de números com borda rasgada, janelas invertidas (A resenha, As regras, O aviso) e uma onda de voz que reage ao ponteiro.
 
 ## Stack
@@ -9,6 +11,7 @@ Identidade visual brutalista em preto e branco: letreiro rolando no topo, títul
 - Um único `index.html` autocontido (HTML + CSS + JS inline, sem build e sem dependências).
 - Fontes do Google Fonts: Archivo (variável), Instrument Serif (itálico) e Space Mono.
 - Canvas 2D para a onda de voz; `prefers-reduced-motion` respeitado; funciona sem JavaScript (conteúdo visível, animações em CSS).
+- Deploy na Vercel conectado a este repositório (push na `main` publica em produção).
 
 ## Rodar localmente
 
